@@ -71,6 +71,8 @@ To **prevent data loss** and allow multi-device access, this feature will:
 - Let users **opt-in** to automatic backups.
 - Allow restoring previous backups in case of errors or accidental deletions.
 
+Related proposal: [Offline-first multi-device sync](multi-device-sync.html) describes encrypted snapshots and how devices replay changes between them. Sync and backup serve different purposes.
+
 
 ### 6. Add Default Categories (Pre-Set Categories + Onboarding Improvements)
 
